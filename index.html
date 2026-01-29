@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <title>SDIHS School Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HEADER */
+        header {
+            background-color: #8A2BE2;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav.topnav {
+            background-color: skyblue;
+            overflow: hidden;
+            display: flex;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        }
+
+        nav.topnav a {
+            float: left;
+            padding: 14px 20px;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav.topnav a:hover {
+            background-color: violet
+        }
+
+        /* CONTAINER */
+        .container {
+            display: flex;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 20%;
+            background-color: #DDA0DD;
+            padding: 30px;
+            height: 550px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .sidebar li {
+            margin-bottom: 10px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .sidebar li:hover {
+            background-color: skyblue;
+        }
+
+        /* ARTICLE */
+        article {
+            padding: 30px;
+            width: 90%;
+            background-color: #DDA0DD;
+            height: 550px;
+        } 
+
+
+        /* FOOTER */
+        footer {
+            background-color: #9370DB;
+            color: white;
+            text-align: center;
+            padding: 5px;
+            clear: both;
+        }
+     
+    </style>
+</head>
+
+<body> 
+  <body style=text-align: center; font-size:150px;">
+    <header>
+      <h1>SDIHS</h1>
+      <p>Barangay Santo Domingo,Santa Rosa City, Laguna<p>
+</header>
+
+
+<style>
+.sidebar li {
+    background-color: #DDA0DD;
+    color: black;
+    float: none;
+    display: block;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #DDA0DD;
+}
+
+li {
+  float: left;
+}
+
+li a, .dropbtn {
+  display: inline-block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+  background-color: skyblue;
+}
+
+li.dropdown {
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #DDA0DD;
+  min-width: 160px;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: skyblue;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+</style>
+
+</head>
+<body>
+
+
+<ul class="nav">
+    <li><a onclick="loadHome()">Home</a></li>
+
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Activity</a>
+    <div class="dropdown-content">
+     <a onclick="loadActivity(1)">Activity 1</a>
+     <a onclick="loadActivity(2)">Activity 2</a>
+     <a onclick="loadActivity(3)">Activity 3</a></li>
+
+       
+<li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Assessment</a>
+    <div class="dropdown-content">
+       <a onclick="loadQuiz(1)">Quiz 1</a>
+       <a onclick="loadQuiz(2)">Quiz 2</a>
+       <a onclick="loadQuiz(3)">Quiz 3</a>
+    </li>
+
+ 
+<li><a onclick="showReference()">Reference</a></li>
+
+ <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">About</a>
+    <div class="dropdown-content">
+      <a href="https://www.facebook.com/share/14SuZb9FkcP/">Bargola,Shella Mae</a>
+      <a href="https://www.facebook.com/share/1Kn2Qce3DL/">Boter, Joyce Ann</a>
+      <a href="https://www.facebook.com/share/17oRZAFFjC/">Nulo, Sophia Mae</a>
+      <a href="https://www.facebook.com/share/1D5XeJ4o4g/">Salazar, Judy Ann</a>
+      <a href="https://www.facebook.com/share/1G96aq71y2/">Simbajon, Rhea Mae</a>
+    </div>
+  </li>
+  </ul>
+ </style>
+   
+<div class="container">
+        <!-- SIDEBAR -->
+        <nav class="sidebar">
+            <ul>
+                <li onclick="showContent()">Content</li>
+                <li onclick="showObjectives()">Objectives</li>
+                <li onclick="showLegal()">Legal basis</li>
+                <li onclick="showReference()">References</li>
+            </ul>
+        </nav>
+
+<!-- ARTICLE -->
+        <article id="content">
+            <h2>WELCOME SDIHS!</h2>
+<p>Batang Santo likas na Mabait, Matalino, at Aktibo!</p>
+            
+            
+        </article>
+    </div>
+
+
+    <footer>
+        <p>Fourth Year Students Batch 2025-2026</p>
+       </footer>
+       <!-- JAVASCRIPT  -->
+    <script>
+function loadHome() {
+
+document.getElementById("content").innerHTML = `
+            <h2>Mission</h2>
+            <p>“To protect and promote the right of every Filipino
+to quality, equitable, culture-based,
+and complete basic education
+where:
+Students learn in a child-friendly, gender-sensitive, safe, and motivating environment
+Teachers facilitate learning and constantly nurture every learner
+Administrators and staff ensure an enabling and supportive environment for effective learning
+Family, community, and other stakeholders are actively engaged and share responsibility for developing life-long learners”.</p>
+
+            <h2>Vision</h2>
+            <p>“We dream of Filipinos
+who passionately love their country
+and whose values and competencies
+enable them to realize their full potential
+and contribute meaningfully to building the nation.”
+
+As a learner-centered public institution,
+the Department of Education
+continuously improves itself
+to better serve its stakeholders.</p>
+
+            <h2>Core Values</h2>
+            <p>
+                MAKA-Diyos<br>
+                MAKA-Tao<br>
+                MAKA-Kalikasan<br>
+                MAKA-Bansa
+            </p>`; 
+              }
+function showContent() {
+   document.getElementById("content").innerHTML = `
+ <h2>All about COMPUTER</h2>
+             
+<p>
+A computer is an electronic device made up of different parts that work together to process data and produce information. These parts are classified into hardware, software, and peopleware.<br>
+
+Hardware refers to the physical parts of a computer that can be seen and touched. Examples of hardware are the keyboard and mouse, which are used to input data; the Central Processing Unit (CPU), which processes instructions; and the monitor, which displays output. Other hardware components include printers, speakers, and storage devices.<br>
+
+Software refers to the programs and operating systems that tell the computer what to do. Examples of software include operating systems like Windows, application programs such as word processors, and web browsers. Software allows the hardware to function properly and perform specific tasks.<br>
+
+Peopleware refers to the people who use and operate the computer system. This includes users such as students, teachers, programmers, and technicians. Peopleware is important because computers need human instructions to work effectively. </p>
+<h1>
+        Different Parts of a Computer 
+</h1>
+ <ol style="list-style-type: decimal;">
+  <li>Mouse
+A pointing device used to move the cursor on the screen. It helps you click, select, drag, and open files or programs.</li><br>   
+<li>Keyboard
+An input device used to type letters, numbers, and commands into the computer.</li><br>     
+<li>Monitor
+The screen that displays images, videos, and information from the computer.</li><br>       
+<li>CPU (Central Processing Unit)
+Known as the “brain” of the computer. It processes all instructions and controls the whole system.</li><br>
+<li>System Unit
+The main box that contains important internal parts like the motherboard, processor, and hard drive.</li><br>
+<li>Printer
+An output device used to print documents and pictures on paper.</li><br> 
+<li>Speakers
+Output devices that produce sound from the computer.</li><br> <li>Hard Drive
+A storage device where files, programs, and data are saved.</li><br> 
+<li>RAM (Random Access Memory)
+Temporary memory that helps the computer run programs quickly.</li><br> 
+<li>Motherboard
+The main circuit board that connects all parts of the computer together.</li></ol>
+<p><b>
+
+<a class="highlight" href="computer.html">COMPUTERS<br></a></b></p>
+            `;
+        }
+function loadActivity(num) {
+    if (num === 1) 
+     {
+        document.getElementById("content").innerHTML = `
+            <h2>Activity 1: Classify the Computer Parts</h2>
+   
+    <p><b>Direction:</b> Write each computer part under the correct category.</p> 
+
+    <p>
+    <b>Choices:</b> Keyboard, Mouse, Monitor, Printer, CPU, Speakers, Scanner
+    </p> 
+
+    <p>
+    <b>Input Devices:</b><br>
+    ___________________________<br><br> 
+
+    <b>Output Devices:</b><br>
+    ___________________________<br><br> 
+
+    <b>Processing Device:</b><br>
+    ___________________________
+    </p> 
+
+    <br>
+        `;
+    } if (num === 2) {
+        document.getElementById("content").innerHTML = `
+            <h2>Activity 2: Identify the Computer Parts</h2>
+    <p><b>Direction:</b> Identify the computer part being described. Write your answer on the blank.</p> 
+
+    <p>
+    1. It is used to type letters, numbers, and symbols. ____________<br><br>
+    2. It shows pictures, videos, and text on the screen. ____________<br><br>
+    3. It is known as the “brain of the computer". ____________<br><br>
+    4. It produces hard copies of documents. ____________<br><br>
+    5. It is used to move the pointer and click items on the screen. ____________
+    </p> 
+
+    <br>
+        `;
+    } if (num === 3) {
+     document.getElementById("content").innerHTML = `
+            <h2>Activity 3: Match the Computer Parts</h2>
+    <p><b>Direction:</b> Match Column A with Column B. Write the letter of the correct answer on the blank.</p> 
+
+    <p>
+    <b>Column A</b><br>
+    1. Keyboard _____<br>
+    2. Mouse _____<br>
+    3. Monitor _____<br>
+    4. CPU _____<br>
+    5. Printer _____
+    </p> 
+
+    <p>
+    <b>Column B</b><br>
+    A. Displays information<br>
+    B. Controls and processes data<br>
+    C. Used to type<br>
+    D. Prints documents<br>
+    E. Used to point and click
+    </p>
+
+        `;
+}
+
+}function loadQuiz(num) {
+    if (num === 1) {
+        document.getElementById("content").innerHTML = `
+            <p><h1>Assessment Quiz: Different Parts of computer</h1>
+
+    <!-- Student Information Section -->
+    <div class="student-details">
+        <p>Name: ________________________</p>
+        <p>Grade & Section: ______________</p>
+        <p>Date: ________________________</p>
+    </div>
+
+    <div class="section">
+        <h2>Quiz 1</h2>
+        <div class="multiple-choice">
+            <ol>
+                <li>What do we call the physical parts of a computer such as the keyboard, mouse, CPU, and monitor?</li><br>
+                    <ul class="options">
+                        <li>A. software</li>
+                        <li>B. peoplewarw</li>
+                        <li>C. hardware</li>
+                        <li>D. data</li>
+                    </ul>
+                </li>
+                <li>Who are considered as peopleware in a computer system?</li><br>
+                    <ul class="options">
+                        <li>A. hardware</li>
+                        <li>B. software</li>
+                        <li>C. people 
+eware</li>
+                        <li>D. device</li>
+                    </ul>
+                </li>
+                <li>Who are considered as peopleware in a computer system?</li><br>
+                    <ul class="options">
+                        <li>A. computer parts</li>
+                        <li>B. programs</li>
+                        <li>C. users of the computer</li>
+                        <li>D. internet connection</li>
+                    </ul>
+                </li>
+                <li>What is the main purpose of the different parts of a computer working together?</li><br>
+                    <ul class="options">
+                        <li>A. To decorate the computer</li>
+                        <li>B. To save electricity</li>
+                        <li>C. To process data and produce information</li>
+                        <li>D. To make the computer bigger</li>
+                    </ul>
+                </li>
+                <li>Who are considered as peopleware in a computer system?</li><br>
+                    <ul class="options">
+                        <li>A. Republic Act No. 9165</li>
+                        <li>B. Republic Act No. 10533</li>
+                        <li>C. Republic Act No. 1425</li>
+                        <li>D. Republic Act No. 10931</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </div>
+        `;
+}
+    else if (num === 2) {
+        document.getElementById("content").innerHTML = `
+            <h1>QUIZ 2</h1>
+            <p><b>Choose the correct answer.</b></p>
+
+    <p>
+    1. Which part of the computer is known as the “brain” of the computer?<br>
+    A. Monitor
+    B. CPU
+    C. Keyboard
+    D. Mouse
+    </p>
+
+    <p>
+    2. Which device is used to type letters, numbers, and symbols?<br>
+    A. Mouse
+    B. Monitor
+    C. Keyboard
+    D. Speaker
+    </p>
+
+    <p>
+    3. What part of the computer displays text, images, and videos?<br>
+    A. System Unit
+    B. Monitor
+    C. Printer
+    D. Webcam
+    </p>
+
+    <p>
+    4. Which device is used to point, click, and drag items on the screen?<br>
+    A. Keyboard
+    B. Scanner
+    C. Mouse<
+    D. Speaker
+    </p>
+
+    <p>
+    5. Which of the following is an output device?<br>
+    A. Keyboard
+    B. Mouse
+    C. Monitor
+    D. CPU
+    </p>
+
+    <br>
+        `;
+    }
+if (num === 3) {
+        document.getElementById("content").innerHTML = `
+            <h1>QUIZ 3</h1>
+            <p><b>True or False</b></p>
+    <p>Write <b>True</b> if the statement is correct, <b>False</b> if not.</p> 
+
+    <p>
+    1. The keyboard is an output device. _______<br><br>
+    2. The CPU processes data and instructions. _______<br><br>
+    3. A mouse is used to display information. _______<br><br>
+    4. A printer is an output device. _______<br><br>
+    5. The monitor is used to type text. _______
+    </p> 
+        `;
+    }
+}
+
+        function showObjectives() {
+            document.getElementById("content").innerHTML = `
+                <h1>Objectives</h1>
+<ol style="list-style-type: decimal;">
+<li>We will learn the parts of the computer:</li><br>
+    <li>To understand more in computer</li><br>
+        <li>Fun activities of computers</li>
+    </ol>
+            `;
+        }
+
+        function showLegal() {
+            document.getElementById("content").innerHTML = `
+                <h1>Legal Basis</h1>
+                <p>This program is based on Electronic Commerce Act of 2000 (RA 8792)* - Provides a legal framework for electronic transactions, including contracts, digital signatures, and electronic documents.The use of computers is guided by laws and policies that promote responsible and ethical use of technology and this study is supported by Article XIV, Section 1 of the 1987 Philippine Constitution, which promotes quality education, and Republic Act No. 10533 (Enhanced Basic Education Act of 2013), which integrates ICT and computer education in schools. </p>
+            `;
+        }
+
+function showReference() {
+            document.getElementById("content").innerHTML = `
+                <h1>Reference</h1>
+                <p>Online educational resources about basic computer studies
+</p>
+<ul>
+<li>1987 Philippine Constitution
+Republic Act No. 10533 (Enhanced Basic Education Act of 2013)
+</li>
+    <li>Republic Act No. 10173 – Data Privacy Act of 2012
+</li>
+        <li>Computer Fundamentals textbooks</li>
+        <li>Department of Education (DepEd) ICT policies
+</li>
+    </ul>
+            `;
+        }
+    </script>
+
+</body>
+</html>
